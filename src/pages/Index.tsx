@@ -27,10 +27,10 @@ const Index = () => {
               Handmade with love 🌸
             </p>
             <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 animate-fade-up-delay-1">
-              Handmade Petal Dreams, Crafted with Love
+              Everlasting Blooms for Life’s Softest Moments
             </h1>
             <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8 max-w-lg animate-fade-up-delay-2">
-              Soft, cute pipe cleaner flowers for gifts, décor &amp; special moments. Custom designs, island-wide delivery.
+              Unique, custom-made pipe cleaner floral arrangements delivered right to your door. The perfect gift for someone who deserves something truly special.
             </p>
             <div className="flex flex-wrap gap-4 animate-fade-up-delay-2">
               <Link to="/shop">
