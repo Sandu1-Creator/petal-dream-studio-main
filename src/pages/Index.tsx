@@ -34,7 +34,7 @@ const Index = () => {
             </p>
             <div className="flex flex-wrap gap-4 animate-fade-up-delay-2">
               <Link to="/shop">
-                <Button variant="hero" size="lg">Shop Now <ChevronRight size={18} /></Button>
+                <Button variant="outline" size="lg" className="border-pink-300 text-pink-500 hover:bg-pink-50 bg-transparent transition-all">Shop Now <ChevronRight size={18} className="ml-2"/></Button>
               </Link>
               <a href="https://wa.me/94705253198" target="_blank" rel="noopener noreferrer">
                 <Button variant="whatsapp" size="lg"><MessageCircle size={18} color="#3BA424"/> Order via WhatsApp</Button>
